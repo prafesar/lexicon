@@ -1,0 +1,17 @@
+slug: tree
+text: tree
+forms: [trees]
+soundsLike: [three]
+meanings:
+  - key: plant
+    partOfSpeech: noun
+    definition: >-
+      A tall plant with a wooden trunk and branches.
+    translations:
+      ru: [дерево]
+    distractors:
+      ru: [три, куст]
+contexts:
+  - text: There is a bird in the tree.
+    translations:
+      ru: [На дереве сидит птица.]

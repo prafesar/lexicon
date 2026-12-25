@@ -4,6 +4,10 @@ forms: [hesitates, hesitated, hesitating]
 meanings:
   - key: pause
     partOfSpeech: verb
+    definition: >-
+      To pause or slow down before doing or saying something because you feel unsure.
     translations:
       ru: [колебаться, медлить]
+    distractors:
+      ru: [решаться, спешить]
     tags: [uncertainty]

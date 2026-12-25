@@ -4,5 +4,9 @@ forms: [fetches, fetched, fetching]
 meanings:
   - key: general
     partOfSpeech: verb
+    definition: >-
+      To get data or an object from somewhere, often from a remote place.
     translations:
       ru: ["получать", "извлекать"]
+    distractors:
+      ru: [отправлять, удалять]

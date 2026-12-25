@@ -4,5 +4,9 @@ forms: [color, colours, colors]
 meanings:
   - key: hue
     partOfSpeech: noun
+    definition: >-
+      The appearance of something that makes us see it as red, blue, green and so on.
     translations:
       ru: [цвет]
+    distractors:
+      ru: [форма, размер]

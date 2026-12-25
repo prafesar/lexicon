@@ -4,5 +4,9 @@ forms: [serializes, serialized, serializing]
 meanings:
   - key: general
     partOfSpeech: verb
+    definition: >-
+      To convert data into a format that can be stored or transmitted.
     translations:
       ru: ["сериализовать"]
+    distractors:
+      ru: [шифровать, сжимать]

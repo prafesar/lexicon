@@ -4,5 +4,9 @@ forms: [parses, parsed, parsing]
 meanings:
   - key: general
     partOfSpeech: verb
+    definition: >-
+      To read text or data and split it into parts according to its rules.
     translations:
       ru: ["разбирать"]
+    distractors:
+      ru: [компилировать, собирать]

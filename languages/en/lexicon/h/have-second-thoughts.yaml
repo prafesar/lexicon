@@ -4,6 +4,10 @@ forms: [has second thoughts, had second thoughts, having second thoughts]
 meanings:
   - key: reconsider
     partOfSpeech: verb
+    definition: >-
+      To start doubting a decision that you have already made.
     translations:
       ru: [начать сомневаться в принятом решении]
+    distractors:
+      ru: [принять окончательное решение, успокоиться]
     tags: [uncertainty]

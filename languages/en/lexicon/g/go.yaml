@@ -4,5 +4,9 @@ forms: [goes, went, gone, going]
 meanings:
   - key: move
     partOfSpeech: verb
+    definition: >-
+      To move or travel from one place to another.
     translations:
       ru: [идти, ехать]
+    distractors:
+      ru: [приходить, оставаться]

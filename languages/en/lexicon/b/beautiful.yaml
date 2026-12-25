@@ -4,5 +4,9 @@ forms: []
 meanings:
   - key: attractive
     partOfSpeech: adjective
+    definition: >-
+      Very pleasing to look at or to hear.
     translations:
       ru: [красивый, прекрасный]
+    distractors:
+      ru: [уродливый, обычный]

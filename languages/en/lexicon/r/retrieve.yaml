@@ -4,5 +4,9 @@ forms: [retrieves, retrieved, retrieving]
 meanings:
   - key: general
     partOfSpeech: verb
+    definition: >-
+      To get something back, especially stored data or a lost object.
     translations:
       ru: ["извлекать", "получать"]
+    distractors:
+      ru: [сохранять, терять]

@@ -1,0 +1,16 @@
+slug: three
+text: three
+soundsLike: [tree]
+meanings:
+  - key: number
+    partOfSpeech: determiner
+    definition: >-
+      The number 3; one more than two.
+    translations:
+      ru: [три]
+    distractors:
+      ru: [тридцать, дерево]
+contexts:
+  - text: We need three minutes.
+    translations:
+      ru: [Нам нужно три минуты.]

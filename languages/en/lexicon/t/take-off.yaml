@@ -4,10 +4,18 @@ forms: [takes off, took off, taken off, taking off]
 meanings:
   - key: depart-air
     partOfSpeech: verb
+    definition: >-
+      To leave the ground and begin to fly.
     translations:
       ru: [взлетать]
+    distractors:
+      ru: [приземляться, садиться]
     tags: [travel]
   - key: remove
     partOfSpeech: verb
+    definition: >-
+      To take something away from a place or from your body.
     translations:
       ru: [снимать]
+    distractors:
+      ru: [надевать, поднимать]
