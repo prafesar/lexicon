@@ -1,6 +1,6 @@
 slug: bank
 text: bank
-forms: [banks, banked, banking]
+forms: [banks]
 meanings:
   - key: financial-institution
     partOfSpeech: noun
@@ -17,3 +17,4 @@ contexts:
     translations:
       ru: [Мы сидели на берегу реки.]
     tags: [nature]
+
