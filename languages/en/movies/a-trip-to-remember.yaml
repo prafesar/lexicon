@@ -5,7 +5,7 @@ description: A short original scenario about uncertainty while travelling.
 contexts:
   - text: Are you sure this is the right train?
     translations:
-      ru: [Ты уверен, что это нужный поезд?]
+      ru: ["Ты уверен, что это нужный поезд?"]
     tags: [travel, uncertainty]
     notes: The phrase **Are you sure** asks for confirmation.
 

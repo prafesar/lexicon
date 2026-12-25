@@ -1,6 +1,6 @@
 slug: colour
 text: colour
-forms: [colour, color, colours, colors]
+forms: [color, colours, colors]
 meanings:
   - key: hue
     partOfSpeech: noun

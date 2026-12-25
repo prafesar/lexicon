@@ -4,7 +4,7 @@ title: The Wrong Train
 contexts:
   - text: Are you sure this is the right train?
     translations:
-      ru: [Ты уверен, что это нужный поезд?]
+      ru: ["Ты уверен, что это нужный поезд?"]
     tags: [travel, uncertainty]
   - text: |
       — Does this train stop in York?

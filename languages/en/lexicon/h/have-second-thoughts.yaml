@@ -3,6 +3,7 @@ text: have second thoughts
 forms: [has second thoughts, had second thoughts, having second thoughts]
 meanings:
   - key: reconsider
+    partOfSpeech: verb
     translations:
       ru: [начать сомневаться в принятом решении]
     tags: [uncertainty]
