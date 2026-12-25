@@ -1,0 +1,8 @@
+slug: a-trip-to-remember
+title: A Trip to Remember
+origin: original editorial short-film scenario
+contexts:
+  - text: Are you sure this is the right train?
+    translations:
+      ru: [Ты уверен, что это нужный поезд?]
+    tags: [travel, uncertainty]

@@ -1,0 +1,13 @@
+slug: take-off
+text: take off
+forms: [takes off, took off, taken off, taking off]
+meanings:
+  - key: depart-air
+    partOfSpeech: verb
+    translations:
+      ru: [взлетать]
+    tags: [travel]
+  - key: remove
+    partOfSpeech: verb
+    translations:
+      ru: [снимать]

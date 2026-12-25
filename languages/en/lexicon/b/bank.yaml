@@ -1,0 +1,19 @@
+slug: bank
+text: bank
+forms: [banks, banked, banking]
+meanings:
+  - key: financial-institution
+    partOfSpeech: noun
+    translations:
+      ru: [банк]
+    tags: [finance]
+  - key: river-edge
+    partOfSpeech: noun
+    translations:
+      ru: [берег]
+    tags: [nature]
+contexts:
+  - text: We sat on the bank of the river.
+    translations:
+      ru: [Мы сидели на берегу реки.]
+    tags: [nature]

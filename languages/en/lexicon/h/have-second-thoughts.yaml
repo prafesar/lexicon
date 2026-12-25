@@ -1,0 +1,8 @@
+slug: have-second-thoughts
+text: have second thoughts
+forms: [has second thoughts, had second thoughts, having second thoughts]
+meanings:
+  - key: reconsider
+    translations:
+      ru: [начать сомневаться в принятом решении]
+    tags: [uncertainty]

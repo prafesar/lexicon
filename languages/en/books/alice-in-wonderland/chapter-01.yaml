@@ -1,0 +1,8 @@
+slug: chapter-01
+number: 1
+title: Down the Rabbit-Hole
+contexts:
+  - text: Alice was beginning to get very tired of sitting by her sister on the bank, and of having nothing to do.
+    translations:
+      ru: [Алисе начинало надоедать сидеть рядом с сестрой на берегу и ничего не делать.]
+    tags: [nature]

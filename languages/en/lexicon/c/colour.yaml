@@ -1,0 +1,8 @@
+slug: colour
+text: colour
+forms: [colour, color, colours, colors]
+meanings:
+  - key: hue
+    partOfSpeech: noun
+    translations:
+      ru: [цвет]

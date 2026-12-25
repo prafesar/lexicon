@@ -1,0 +1,9 @@
+slug: hesitate
+text: hesitate
+forms: [hesitates, hesitated, hesitating]
+meanings:
+  - key: pause
+    partOfSpeech: verb
+    translations:
+      ru: [колебаться, медлить]
+    tags: [uncertainty]

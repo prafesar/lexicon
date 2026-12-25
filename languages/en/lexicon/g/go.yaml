@@ -1,0 +1,8 @@
+slug: go
+text: go
+forms: [goes, went, gone, going]
+meanings:
+  - key: move
+    partOfSpeech: verb
+    translations:
+      ru: [идти, ехать]
