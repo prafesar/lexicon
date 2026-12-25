@@ -1,0 +1,16 @@
+slug: except
+text: except
+soundsLike: [accept]
+meanings:
+  - key: excluding
+    partOfSpeech: preposition
+    definition: >-
+      Used to say that someone or something is not included in a group.
+    translations:
+      ru: [кроме, за исключением]
+    distractors:
+      ru: [включая, вместе с]
+contexts:
+  - text: Everyone came except Tom.
+    translations:
+      ru: [Все пришли, кроме Тома.]

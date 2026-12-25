@@ -1,0 +1,25 @@
+slug: accept
+text: accept
+forms: [accepts, accepted, accepting]
+soundsLike: [except]
+meanings:
+  - key: agree-to-receive
+    partOfSpeech: verb
+    definition: >-
+      To agree to receive something that someone offers you.
+    translations:
+      ru: [принимать, соглашаться принять]
+    distractors:
+      ru: [исключать, отказываться]
+  - key: recognize-as-true
+    partOfSpeech: verb
+    definition: >-
+      To agree that something is true, even if you do not like it.
+    translations:
+      ru: [признавать, принимать как факт]
+    distractors:
+      ru: [отрицать, сомневаться]
+contexts:
+  - text: She accepted the job offer.
+    translations:
+      ru: [Она приняла предложение о работе.]

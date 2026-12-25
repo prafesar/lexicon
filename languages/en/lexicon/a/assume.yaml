@@ -4,5 +4,9 @@ forms: [assumes, assumed, assuming]
 meanings:
   - key: general
     partOfSpeech: verb
+    definition: >-
+      To think something is true without being sure.
     translations:
       ru: ["предполагать"]
+    distractors:
+      ru: [подтверждать, доказывать]

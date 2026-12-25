@@ -4,5 +4,9 @@ forms: [smaller, smallest]
 meanings:
   - key: general
     partOfSpeech: adjective
+    definition: >-
+      Not large in size or amount.
     translations:
       ru: ["небольшой", "маленький"]
+    distractors:
+      ru: [огромный, высокий]

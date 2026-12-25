@@ -3,10 +3,18 @@ text: little
 meanings:
   - key: size
     partOfSpeech: adjective
+    definition: >-
+      Small in size.
     translations:
       ru: ["маленький"]
+    distractors:
+      ru: [широкий, огромный]
   - key: amount
     partOfSpeech: determiner
+    definition: >-
+      Not much of something.
     translations:
       ru: [мало, немного]
+    distractors:
+      ru: [много, достаточно]
     tags: [quantifiers]

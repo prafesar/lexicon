@@ -4,5 +4,9 @@ forms: [estimates]
 meanings:
   - key: general
     partOfSpeech: noun
+    definition: >-
+      An approximate idea of how much something costs or how long it will take.
     translations:
       ru: ["оценка"]
+    distractors:
+      ru: [точное измерение, расписание]

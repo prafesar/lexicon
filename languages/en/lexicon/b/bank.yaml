@@ -4,13 +4,21 @@ forms: [banks]
 meanings:
   - key: financial-institution
     partOfSpeech: noun
+    definition: >-
+      A place where people keep money, borrow money or make payments.
     translations:
       ru: [банк]
+    distractors:
+      ru: [магазин, кошелёк]
     tags: [finance]
   - key: river-edge
     partOfSpeech: noun
+    definition: >-
+      The land along the side of a river.
     translations:
       ru: [берег]
+    distractors:
+      ru: [мост, русло]
     tags: [nature]
 contexts:
   - text: We sat on the bank of the river.
