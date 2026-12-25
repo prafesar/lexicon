@@ -1,0 +1,8 @@
+slug: small
+text: small
+forms: [smaller, smallest]
+meanings:
+  - key: general
+    partOfSpeech: adjective
+    translations:
+      ru: ["небольшой", "маленький"]

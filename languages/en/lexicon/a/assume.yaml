@@ -1,0 +1,8 @@
+slug: assume
+text: assume
+forms: [assumes, assumed, assuming]
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru: ["предполагать"]

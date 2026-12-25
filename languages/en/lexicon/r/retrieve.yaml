@@ -1,0 +1,8 @@
+slug: retrieve
+text: retrieve
+forms: [retrieves, retrieved, retrieving]
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru: ["извлекать", "получать"]

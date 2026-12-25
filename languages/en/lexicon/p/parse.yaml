@@ -1,0 +1,8 @@
+slug: parse
+text: parse
+forms: [parses, parsed, parsing]
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru: ["разбирать"]

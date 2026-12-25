@@ -1,0 +1,12 @@
+slug: little
+text: little
+meanings:
+  - key: size
+    partOfSpeech: adjective
+    translations:
+      ru: ["маленький"]
+  - key: amount
+    partOfSpeech: determiner
+    translations:
+      ru: [мало, немного]
+    tags: [quantifiers]

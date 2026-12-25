@@ -1,0 +1,8 @@
+slug: estimate
+text: estimate
+forms: [estimates]
+meanings:
+  - key: general
+    partOfSpeech: noun
+    translations:
+      ru: ["оценка"]

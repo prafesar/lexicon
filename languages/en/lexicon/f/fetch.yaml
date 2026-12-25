@@ -1,0 +1,8 @@
+slug: fetch
+text: fetch
+forms: [fetches, fetched, fetching]
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru: ["получать", "извлекать"]

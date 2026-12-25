@@ -1,0 +1,8 @@
+slug: serialize
+text: serialize
+forms: [serializes, serialized, serializing]
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru: ["сериализовать"]
