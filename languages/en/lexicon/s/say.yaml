@@ -1,0 +1,17 @@
+slug: say
+text: say
+forms: [says, said, saying]
+meanings:
+  - key: express-in-words
+    partOfSpeech: verb
+    definition: >-
+      To express something in words, with your voice or in writing.
+    translations:
+      ru: [сказать, говорить]
+    distractors:
+      ru: [спросить, ответить]
+contexts:
+  - text: She said the deadline had changed.
+    translations:
+      ru: ["Она сказала, что срок перенесли."]
+    tags: [communication]

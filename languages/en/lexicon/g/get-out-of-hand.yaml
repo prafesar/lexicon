@@ -1,0 +1,17 @@
+slug: get-out-of-hand
+text: get out of hand
+forms: [gets out of hand, got out of hand, getting out of hand]
+meanings:
+  - key: lose-control
+    partOfSpeech: verb
+    definition: >-
+      To become impossible to control.
+    translations:
+      ru: [выходить из-под контроля]
+    distractors:
+      ru: [разрешаться благополучно, улучшаться]
+contexts:
+  - text: The situation is getting out of hand.
+    translations:
+      ru: [Ситуация выходит из-под контроля.]
+    tags: [work]

@@ -1,0 +1,31 @@
+slug: few
+text: few
+forms: [fewer, fewest]
+meanings:
+  - key: small-number
+    partOfSpeech: determiner
+    definition: >-
+      A small number of countable things; with "a", it means some, and that is enough.
+    translations:
+      ru: [несколько, немного]
+    distractors:
+      ru: [много, достаточно]
+    tags: [quantifiers]
+  - key: hardly-any
+    partOfSpeech: determiner
+    definition: >-
+      Without "a", it stresses that the number is smaller than you want.
+    translations:
+      ru: [мало, почти нет]
+    distractors:
+      ru: [много, порядочно]
+    tags: [quantifiers]
+contexts:
+  - text: I have a few ideas.
+    translations:
+      ru: [У меня есть несколько идей.]
+    tags: [quantifiers]
+  - text: Few people know the whole story.
+    translations:
+      ru: [Мало кто знает всю историю.]
+    tags: [quantifiers]

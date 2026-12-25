@@ -1,0 +1,21 @@
+slug: discuss
+text: discuss
+forms: [discusses, discussed, discussing]
+meanings:
+  - key: consider-together
+    partOfSpeech: verb
+    definition: >-
+      To think or talk about something with someone in order to understand it or reach a decision.
+    translations:
+      ru: [обсуждать, рассматривать]
+    distractors:
+      ru: [игнорировать, спорить]
+contexts:
+  - text: We need to discuss the deadline.
+    translations:
+      ru: [Нам нужно обсудить срок.]
+    tags: [communication]
+  - text: We discussed the issue with the client.
+    translations:
+      ru: [Мы обсудили вопрос с клиентом.]
+    tags: [communication, work]

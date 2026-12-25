@@ -1,0 +1,29 @@
+slug: tell
+text: tell
+forms: [tells, told, telling]
+meanings:
+  - key: inform
+    partOfSpeech: verb
+    definition: >-
+      To give someone information in speech or in writing.
+    translations:
+      ru: [сообщить, рассказать]
+    distractors:
+      ru: [спросить, посоветовать]
+  - key: instruct
+    partOfSpeech: verb
+    definition: >-
+      To say that someone must do something.
+    translations:
+      ru: [велеть, приказать]
+    distractors:
+      ru: [разрешить, попросить]
+contexts:
+  - text: She told me the deadline had changed.
+    translations:
+      ru: ["Она сообщила мне, что срок перенесли."]
+    tags: [communication]
+  - text: The manager told me to check the logs.
+    translations:
+      ru: [Менеджер велел мне проверить логи.]
+    tags: [communication, verb-patterns]

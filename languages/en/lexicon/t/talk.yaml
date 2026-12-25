@@ -1,0 +1,21 @@
+slug: talk
+text: talk
+forms: [talks, talked, talking]
+meanings:
+  - key: converse
+    partOfSpeech: verb
+    definition: >-
+      To have a conversation with someone; to discuss something in an informal way.
+    translations:
+      ru: [беседовать, разговаривать, обсуждать]
+    distractors:
+      ru: [спорить, молчать]
+contexts:
+  - text: We talked for an hour after the meeting.
+    translations:
+      ru: [Мы беседовали час после встречи.]
+    tags: [communication]
+  - text: Let's talk about the release plan.
+    translations:
+      ru: [Давай поговорим о плане релиза.]
+    tags: [communication]

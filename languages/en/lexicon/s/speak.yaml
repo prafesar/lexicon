@@ -1,0 +1,29 @@
+slug: speak
+text: speak
+forms: [speaks, spoke, spoken, speaking]
+meanings:
+  - key: use-voice
+    partOfSpeech: verb
+    definition: >-
+      To say words with your voice; to talk about something, especially formally.
+    translations:
+      ru: [говорить, разговаривать, выступать]
+    distractors:
+      ru: [слушать, молчать]
+  - key: know-language
+    partOfSpeech: verb
+    definition: >-
+      To know a language and be able to use it.
+    translations:
+      ru: [говорить на языке, владеть языком]
+    distractors:
+      ru: [читать, переводить]
+contexts:
+  - text: Could I speak to you for a moment?
+    translations:
+      ru: ["Можно с вами поговорить минутку?"]
+    tags: [communication]
+  - text: She speaks German.
+    translations:
+      ru: [Она говорит по-немецки.]
+    tags: [communication]
