@@ -8,6 +8,14 @@ Language directories contain alphabetic lexicon YAML, source YAML (books, movies
 ## Lexicon and contexts
 Lexical entries retain slug, text, optional forms (plain array), meanings (key, partOfSpeech, translations, optional tags), and optional contexts. Forms must correspond to represented meanings. Translations are language-keyed arrays. Contexts use text, translations, optional tags and notes (Markdown). Inline Markdown emphasis is permitted in context text; identity uses normalized plain text, not formatting. Sources may have description (Markdown). Source hierarchy is inherited from containing material. Source identity must be independent of file moves; context identity is normalized text plus source identity. Exact normalization, hash algorithm, stable sense/source identifiers and duplicate conflict handling remain A3 decisions. No global lexical-context relation; local sense association is optional and its mechanism remains open. Tags may describe themes or grammatical constructions.
 
+### Editorial rules for forms
+
+For every new or edited single-word entry, explicitly populate `forms` with common grammatical forms and common spelling variants relevant to its represented meanings. Use `forms: []` when no additional forms apply. Keep the field a plain array of strings; exclude the canonical text, duplicate values, derived lexical units and analytical constructions.
+
+For multiword entries, `forms` remains optional; normally omit it for new entries and preserve valid existing forms. A form matching another entry's canonical text or forms is not sufficient evidence of duplication or grounds for merging entries. Forms need not be globally unique.
+
+These are editorial requirements, not a new implementation contract. Existing entries may omit the field until edited; no bulk rewrite is required.
+
 ### Optional lexical enrichment
 
 - `definition`: string on a meaning, written in the language of the lexical entry. Explain the concept in simple, natural language suitable for speech; avoid circular definitions where practical.
