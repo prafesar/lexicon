@@ -1,0 +1,12 @@
+slug: little-adjective
+text: little
+forms: [littler, littlest]
+meanings:
+  - key: size
+    partOfSpeech: adjective
+    definition: >-
+      Small in size.
+    translations:
+      ru: ["маленький"]
+    distractors:
+      ru: [широкий, огромный]

@@ -4,7 +4,7 @@ title: "Small vs Little"
 kind: comparison
 publishedAt: "2026-12-29"
 tags: [quantifiers, nuance]
-lexicon: [small, little]
+lexicon: [small, little-adjective, little-determiner]
 contexts:
   - text: "We have a little time."
     translations:

@@ -4,7 +4,7 @@ title: "Quantifiers — how much, how many, some and any"
 kind: construction
 publishedAt: "2027-01-03"
 tags: [quantifiers, grammar]
-lexicon: [little, few]
+lexicon: [little-determiner, few]
 contexts:
   - text: "We don't have much time."
     translations:

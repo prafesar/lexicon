@@ -3,7 +3,7 @@ slug: reading-alice
 title: Читаем Alice in Wonderland
 kind: topic
 publishedAt: "2026-12-28"
-lexicon: [bank]
+lexicon: [bank-river]
 sourceRefs: [books/alice-in-wonderland]
 ---
 

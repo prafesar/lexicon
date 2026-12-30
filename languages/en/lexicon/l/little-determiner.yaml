@@ -1,14 +1,7 @@
-slug: little
+slug: little-determiner
 text: little
+forms: []
 meanings:
-  - key: size
-    partOfSpeech: adjective
-    definition: >-
-      Small in size.
-    translations:
-      ru: ["маленький"]
-    distractors:
-      ru: [широкий, огромный]
   - key: amount
     partOfSpeech: determiner
     definition: >-

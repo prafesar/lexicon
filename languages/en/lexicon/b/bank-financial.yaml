@@ -1,0 +1,13 @@
+slug: bank-financial
+text: bank
+forms: [banks]
+meanings:
+  - key: financial-institution
+    partOfSpeech: noun
+    definition: >-
+      A place where people keep money, borrow money or make payments.
+    translations:
+      ru: [банк]
+    distractors:
+      ru: [магазин, кошелёк]
+    tags: [finance]
