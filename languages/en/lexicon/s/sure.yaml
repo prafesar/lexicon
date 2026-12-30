@@ -1,0 +1,13 @@
+slug: sure
+text: sure
+forms:
+- surer
+- surest
+meanings:
+- key: general
+  partOfSpeech: adjective
+  translations:
+    ru:
+    - уве́ренный
+    - надёжный
+    - ве́рный

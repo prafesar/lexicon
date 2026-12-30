@@ -1,0 +1,9 @@
+slug: give-up
+text: give up
+meanings:
+- key: general
+  partOfSpeech: verb
+  translations:
+    ru:
+    - сдаваться
+    - прекращать

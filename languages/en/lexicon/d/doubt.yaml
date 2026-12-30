@@ -1,0 +1,11 @@
+slug: doubt
+text: doubt
+forms:
+- doubts
+meanings:
+- key: general
+  partOfSpeech: noun
+  translations:
+    ru:
+    - сомне́ние
+    - вопро́с

@@ -3,10 +3,14 @@
 Approved editorial direction; implementation contracts remain provisional until A3 validation.
 
 ## Layout
-Language directories contain alphabetic lexicon YAML, source YAML (books, movies, series, quotes), tags.yaml and publications/year/month/day-slug.md. YAML is JSON-compatible editorial input; JSON is the intended distribution format. Contexts stay in their originating material; no parallel context tree.
+Language directories contain alphabetic lexicon YAML, source YAML (books, movies, series, quotes), tags.yaml and publications/year/month/day-slug.md. Publications and collections are one editorial-material entity, authored as Markdown with YAML frontmatter. YAML is JSON-compatible editorial input; JSON is the intended distribution format. Contexts stay in their originating material; no parallel context tree.
 
 ## Lexicon and contexts
-Lexical entries retain slug, text, optional forms (plain array), meanings (key, partOfSpeech, translations, optional tags), and optional contexts. Forms must correspond to represented meanings. Translations are language-keyed arrays. Contexts use text, translations, optional tags and notes (Markdown). Inline Markdown emphasis is permitted in context text; identity uses normalized plain text, not formatting. Sources may have description (Markdown). Source hierarchy is inherited from containing material. Source identity must be independent of file moves; context identity is normalized text plus source identity. Exact normalization, hash algorithm, stable sense/source identifiers and duplicate conflict handling remain A3 decisions. No global lexical-context relation; local sense association is optional and its mechanism remains open. Tags may describe themes or grammatical constructions.
+Lexical entries retain slug, text, optional forms (plain array), meanings (key, partOfSpeech, translations, optional tags), and optional contexts. Forms must correspond to represented meanings. Translations are language-keyed arrays. Contexts use text, translations, optional tags and notes (Markdown). Inline Markdown emphasis is permitted in context text; identity uses normalized plain text, not formatting. Sources may have description (Markdown). Source hierarchy is inherited from containing material. A material is identified by its language and stable slug, independent of title and file path. Material and context UUIDs are not required.
+
+Context identity follows the existing known-app `content_hash` contract: normalize the ordinary text after removing Markdown markup, apply Unicode NFC, trim leading/trailing whitespace, collapse whitespace runs to one space, preserve case and punctuation, then SHA-256 the JSON tuple `["nabyta/content-hash", 1, "en", normalizedText]`. The language component is currently fixed to `en` by that contract. A context may appear in multiple materials; identical content hashes identify the same original text across those inclusions. Translation, tags and notes are not part of this content hash.
+
+When a person copies an editorial context, the copy's provenance hash records the original context and is immutable. Its current-content hash is calculated from the copy's current text and changes when that text is edited. These hashes serve different purposes and must not be conflated. Tags may describe themes or grammatical constructions.
 
 ### Editorial rules for forms
 
@@ -29,9 +33,11 @@ Markdown body is a complete article or short teaser, not a structured lesson. YA
 
 Only explicitly authored contexts enter the catalog; do not extract Markdown examples, incorrect sentences, grammar patterns or exercise answers automatically. Preserve author grouping in the body. Support ordinary Markdown, headings, nested lists, emphasis, tables, links, and a small Obsidian-style callout subset (info, tip, warning, example); folded answers use `> [!example]-`. No lesson-specific directives or progress. Publication links use stable slugs independent of physical file paths; provisional relative Markdown links in authoring files must resolve to stable application routes at compilation. No separate relationship graph. Safe rendering is required.
 
-Publications and source pages reuse shared lists, collection actions and free practice by editorial selection; no embedded lesson engine. Guest practice is temporary, separate from personal FSRS.
+Publications and source pages reuse shared lists, collection actions and free practice by editorial selection; no embedded lesson engine. Guest practice is temporary, separate from personal FSRS. Frontmatter `lexicon` contains ordered stable lexical slugs; `sourceRefs` records provenance and citations, not context identity. Do not invent UUIDs for a material or context. If two source materials have the same language and slug, resolve the editorial collision explicitly in one material while preserving both intended contents; never silently replace the existing publication.
 
 ## Provenance
-Distinguish context source identity from editorial provenance (origin or source citations in article body). Use original examples or verified licensed/public-domain material; record attribution and license where required. No bulk import of private archives, PDFs or transcripts.
+Distinguish context identity from editorial provenance (origin or source citations in `sourceRefs` or article body). Before open publication, verify that the material is original or that its license/public-domain status permits reuse, and record attribution and license where required. A public repository or an earlier publication by itself does not establish reuse permission. No bulk import of private archives, PDFs or transcripts.
+
+When an editorial context is copied into personal knowledge, its origin hash is immutable provenance. Its current-content hash is recomputed from the person's present text and changes on edits. Neither hash is a material or context UUID.
 
 No schema, build infrastructure, dictionary migration or deployment in this branch.
