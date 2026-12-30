@@ -27,9 +27,45 @@ members:
 ---
 ```
 
-The short form inherits the collection language. The expanded form also defaults `language` to the collection language. Member title and description are local display overrides; they never edit the referenced document. Collections may contain sets or other collections, and a document may belong to multiple collections. Reject missing targets, self-links, repeated members within one collection, and cycles in the collection graph. Resolve every reference by `(language, slug)`, never by file path. Collections own their tags; tags are not inherited from members.
+The short form inherits the collection language. The expanded form also defaults `language` to the collection language. Member title and description are local display overrides; they never edit the referenced document. Collections may contain sets or other collections, and a document may belong to multiple collections. Reject missing targets, self-links and repeated members within one collection. Cycles between distinct collections are allowed; members are exposed directly, without recursive aggregation. Resolve every reference by `(language, slug)`, never by file path. Collections own their tags; tags are not inherited from members.
 
-Use collections for a course sequence, a learning track spanning topics, selected chapters or readings from books, and thematic groupings of otherwise independent materials. These are editorial uses of the same collection structure; do not add course-, book-, or track-specific document types.
+Use the same collection structure for a course sequence, a learning track, selected book readings, or thematic materials. For example:
+
+```yaml
+# Learning track
+---
+slug: confident-speaking
+type: collection
+kind: track
+title: Confident Speaking
+members: [express-yourself, handling-problems-and-support]
+---
+```
+
+```yaml
+# Book readings and thematic materials
+---
+slug: alice-reading-plan
+type: collection
+kind: book
+title: Alice in Wonderland: Reading Plan
+members:
+  - slug: reading-alice
+    title: Read with vocabulary notes
+---
+```
+
+```yaml
+---
+slug: expressing-uncertainty
+type: collection
+kind: topic
+title: Expressing Uncertainty
+members: [expressing-doubt, estimates-and-uncertainty]
+---
+```
+
+These are editorial uses of the same collection structure; do not add course-, book-, or track-specific document types.
 
 ## Lexicon and contexts
 Lexical entries retain slug, text, forms (plain array; see the editorial rule below), meanings (key, partOfSpeech, translations, optional tags), and optional contexts. Forms must correspond to represented meanings. Translations are language-keyed arrays. Contexts use text, translations, optional tags and notes (Markdown). Inline Markdown emphasis is permitted in context text; identity uses normalized plain text, not formatting. Sources may have description (Markdown). Source hierarchy is inherited from containing material. A material is identified by its language and stable slug, independent of title and file path. Material and context UUIDs are not required.
