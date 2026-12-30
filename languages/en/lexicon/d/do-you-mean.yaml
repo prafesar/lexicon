@@ -1,0 +1,10 @@
+slug: do-you-mean
+text: Do you mean
+meanings:
+- key: general
+  translations:
+    ru:
+    - ты имеешь в виду…?
+    - вы хотите сказать…?
+  tags:
+  - communication

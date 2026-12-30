@@ -5,7 +5,31 @@ Approved editorial direction; implementation contracts remain provisional until 
 ## Layout
 Keep the corpus organized by language under `languages/<language-code>/`. Within each language, place thematic and communicative materials in `topics/<slug>.md`, grammar materials in `grammar/<slug>.md`, and extended vocabulary learning materials in `vocabulary/<slug>.md`. Materials about works live with their work: `books/<work-slug>/`, `movies/<work-slug>/` and `series/<work-slug>/`. Song materials live under `songs/<artist-slug>/`; third-party authored publications live under `publications/<author-slug>/<year>/<month>/`; sequential learning materials live under `courses/`. Create directories only when they contain material. Keep alphabetic lexicon YAML, source YAML, tags and other work metadata in their existing language-scoped locations.
 
-Materials and collections are one editorial-material entity, authored as Markdown with YAML frontmatter. A material is identified by language and stable `slug`, independent of its title or file path. Moving it must not change its slug or contents. YAML is JSON-compatible editorial input; JSON is the intended distribution format. Contexts stay in their originating material; no parallel context tree.
+Editorial documents are authored as Markdown with YAML frontmatter. Their shared metadata includes `language`, stable `slug`, `title`, optional `description`, `tags`, optional authorship metadata, open-ended editorial `kind`, and optional publication information such as `publishedAt`. `type` selects the document structure; it does not describe editorial purpose. `type: set` is a standalone material with its own Markdown, lexical links and contexts. `type: collection` has its own description and ordered `members` links to other editorial documents. For existing documents, an omitted `type` means `set`; no bulk rewrite is needed. A document is identified by `(language, slug)`, independent of title or file path. Moving it does not change its identity or contents. UUIDs are not used for editorial documents or contexts. YAML is JSON-compatible editorial input; JSON is the intended distribution format. Contexts stay in their originating set; no parallel context tree.
+
+### Collections
+
+A collection's `members` array defines its order. A member may be written as a slug string when it uses the collection's language, or as a mapping with required `slug` and optional `language`, `title`, and `description`:
+
+```yaml
+---
+slug: express-yourself
+type: collection
+kind: course
+title: Express Yourself
+description: Как выражать свои мысли на английском.
+tags: [communication, opinion]
+members:
+  - express-yourself-expressing-opinions
+  - slug: express-yourself-clarifying-thoughts
+    title: That's not quite what I mean
+    description: Учимся уточнять мысль.
+---
+```
+
+The short form inherits the collection language. The expanded form also defaults `language` to the collection language. Member title and description are local display overrides; they never edit the referenced document. Collections may contain sets or other collections, and a document may belong to multiple collections. Reject missing targets, self-links, repeated members within one collection, and cycles in the collection graph. Resolve every reference by `(language, slug)`, never by file path. Collections own their tags; tags are not inherited from members.
+
+Use collections for a course sequence, a learning track spanning topics, selected chapters or readings from books, and thematic groupings of otherwise independent materials. These are editorial uses of the same collection structure; do not add course-, book-, or track-specific document types.
 
 ## Lexicon and contexts
 Lexical entries retain slug, text, forms (plain array; see the editorial rule below), meanings (key, partOfSpeech, translations, optional tags), and optional contexts. Forms must correspond to represented meanings. Translations are language-keyed arrays. Contexts use text, translations, optional tags and notes (Markdown). Inline Markdown emphasis is permitted in context text; identity uses normalized plain text, not formatting. Sources may have description (Markdown). Source hierarchy is inherited from containing material. A material is identified by its language and stable slug, independent of title and file path. Material and context UUIDs are not required.
@@ -30,14 +54,14 @@ These are editorial requirements, not a new implementation contract. `forms` is 
 
 All three fields are optional. A3 should preserve them in distribution data; audio lessons, monolingual practice and pronunciation exercises are not required for A3. See bank.yaml and accept.yaml / except.yaml for examples.
 
-## Publications
-Markdown body is a complete article or short teaser, not a structured lesson. YAML frontmatter contains slug, title, publishedAt (quoted date), optional kind, tags, lexicon (array of lexical slugs), contexts, contextFilters and sourceRefs. All study supplements are optional. Kinds initially include comparison, construction, expression and topic; they classify content, not behavior. Dates in prototypes are illustrative. Lexicon is presented as compact links to cards; contexts are the main study list. Named collections are filters, not explicit membership lists. Context filters and source references are provisional shapes illustrated by examples.
+## Sets
+Sets can hold thematic articles, vocabulary materials, or authored learning content. Their Markdown body retains the author's organization; optional study supplements live in frontmatter: `lexicon` (ordered lexical slugs), `contexts`, `contextFilters`, and `sourceRefs`. `kind` is an open editorial classification (for example `comparison`, `construction`, `expression`, `topic`, or `lesson`); it does not create behavior or a new structural type. Lexicon is presented as compact links to cards; contexts are the main study list. Inline lexical links use `[[lexical-slug|display text]]` or `[[lexical-slug]]`, so they remain stable when files move. Named collections are explicit ordered membership lists, not filters. Context filters and source references remain optional metadata.
 
 Use `topics/`, `grammar/` and `vocabulary/` according to the material's primary learning purpose. Put a work-specific reading or viewing material inside that work's directory. Use `publications/<author-slug>/<year>/<month>/<slug>.md` only when the third-party author's identity is established; do not infer or invent an author. Use `songs/<artist-slug>/<slug>.md` for song materials, where the artist slug identifies the performer and does not imply song authorship. A path is organizational metadata, not part of material identity.
 
 Only explicitly authored contexts enter the catalog; do not extract Markdown examples, incorrect sentences, grammar patterns or exercise answers automatically. Preserve author grouping in the body. Support ordinary Markdown, headings, nested lists, emphasis, tables, links, and a small Obsidian-style callout subset (info, tip, warning, example); folded answers use `> [!example]-`. No lesson-specific directives or progress. Publication links use stable slugs independent of physical file paths; provisional relative Markdown links in authoring files must resolve to stable application routes at compilation. No separate relationship graph. Safe rendering is required.
 
-Publications and source pages reuse shared lists, collection actions and free practice by editorial selection; no embedded lesson engine. Guest practice is temporary, separate from personal FSRS. Frontmatter `lexicon` contains ordered stable lexical slugs; `sourceRefs` records provenance and citations, not context identity. Do not invent UUIDs for a material or context. If two source materials have the same language and slug, resolve the editorial collision explicitly in one material while preserving both intended contents; never silently replace the existing publication.
+Sets and collections reuse shared editorial-document links, collection actions and free practice by editorial selection; no embedded lesson engine. Guest practice is temporary, separate from personal FSRS. Frontmatter `lexicon` contains ordered stable lexical slugs; `sourceRefs` records provenance and citations, not context identity. If two documents have the same language and slug, resolve the editorial collision explicitly while preserving both intended contents; never silently replace an existing document.
 
 ## Provenance
 Distinguish context identity from editorial provenance (origin or source citations in `sourceRefs` or article body). Before open publication, verify that the material is original or that its license/public-domain status permits reuse, and record the author, source, attribution and license where required. A public repository or an earlier publication by itself does not establish reuse permission. For third-party publications, preserve author attribution and license terms. For song materials, identify the performer and the songwriter where known; do not assume the performer owns the composition. Reproduce lyrics, translations or other protected song text only when the applicable permission or license allows it, and preserve required attribution. No bulk import of private archives, PDFs or transcripts.

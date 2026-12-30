@@ -1,0 +1,10 @@
+slug: what-i-mean-is
+text: What I mean is
+meanings:
+- key: general
+  translations:
+    ru:
+    - я имею в виду…
+    - я хочу сказать, что…
+  tags:
+  - communication

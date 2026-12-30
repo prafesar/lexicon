@@ -1,0 +1,11 @@
+slug: i-could-be-wrong-but
+text: I could be wrong, but
+meanings:
+- key: general
+  translations:
+    ru:
+    - могу ошибаться, но…
+    - возможно, я ошибаюсь, но…
+  tags:
+  - communication
+  - doubt

@@ -1,0 +1,10 @@
+slug: i-see-your-point
+text: I see your point
+meanings:
+- key: general
+  translations:
+    ru:
+    - я понимаю вашу точку зрения
+    - я понимаю ваш аргумент
+  tags:
+  - communication

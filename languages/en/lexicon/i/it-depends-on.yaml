@@ -1,0 +1,9 @@
+slug: it-depends-on
+text: it depends on
+meanings:
+- key: general
+  translations:
+    ru:
+    - это зависит от…
+  tags:
+  - reasoning
