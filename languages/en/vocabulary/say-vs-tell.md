@@ -184,7 +184,7 @@ contexts:
 
 ## Связанные публикации
 
-- [Get someone to do something](../../2026/12/30-get-someone-to-do.md) — близкая модель *tell someone to do* и *get someone to do*.
+- [Get someone to do something](../grammar/get-someone-to-do.md) — близкая модель *tell someone to do* и *get someone to do*.
 
 ## Происхождение
 

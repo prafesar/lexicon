@@ -194,7 +194,7 @@ contexts:
 
 ## Связанные публикации
 
-- [Small vs Little](../../2026/12/29-small-vs-little.md) — прилагательное *little* и квантификатор *a little*.
+- [Small vs Little](../vocabulary/small-vs-little.md) — прилагательное *little* и квантификатор *a little*.
 
 ## Происхождение
 

@@ -84,7 +84,7 @@ contexts:
 
 ## Связанные публикации
 
-- [Estimates and uncertainty](../../2026/12/31-estimates-and-uncertainty.md) — сомнения и приблизительные оценки.
+- [Estimates and uncertainty](estimates-and-uncertainty.md) — сомнения и приблизительные оценки.
 
 ## Происхождение
 
