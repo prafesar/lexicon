@@ -13,6 +13,10 @@ contexts:
     - В долгосрочной перспективе практика даёт результат.
   tags:
   - long-term
+  notes: |-
+    It costs more now, but it'll save us money in the long run.
+
+    Сейчас это дороже, но в долгосрочной перспективе мы сэкономим.
 sourceRefs:
 - 'known-app/content/sets/in-the-long-run (source snapshot: 004e6c2)'
 ---

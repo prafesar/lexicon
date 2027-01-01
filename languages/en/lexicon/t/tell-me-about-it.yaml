@@ -1,0 +1,8 @@
+slug: tell-me-about-it
+text: Tell me about it
+meanings:
+  - key: general
+    partOfSpeech: null
+    translations:
+      ru:
+        - И не говори. Уж я-то знаю.

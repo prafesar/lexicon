@@ -1,0 +1,15 @@
+slug: recommend
+text: recommend
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru:
+        - рекомендова́ть
+        - порекомендова́ть
+        - посове́товать
+        - сове́товать
+forms:
+  - recommends
+  - recommended
+  - recommending

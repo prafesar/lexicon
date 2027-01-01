@@ -10,7 +10,18 @@ tags:
   - emotions
   - boundaries
 lexicon:
-  - would-rather
+- be-into-something
+- have-a-soft-spot-for-someone-or-something
+- it-s-not-my-cup-of-tea
+- tend-to-do-something
+- would-rather
+- be-comfortable-with-something
+- that-s-just-who-i-am
+- how-should-i-put-it
+- put-something-into-words
+- don-t-get-me-wrong
+- i-can-relate-to-that
+- strike-a-chord-with-someone
 contexts:
   - text: I'm not really into competitive sports.
     translations:
@@ -143,15 +154,15 @@ sourceRefs:
 
 ## Vocabulary
 
-- be into something
-- have a soft spot for someone or something
-- It's not my cup of tea
-- tend to do something
+- [[be-into-something|be into something]]
+- [[have-a-soft-spot-for-someone-or-something|have a soft spot for someone or something]]
+- [[it-s-not-my-cup-of-tea|It's not my cup of tea]]
+- [[tend-to-do-something|tend to do something]]
 - [[would-rather|would rather]]
-- be comfortable with something
-- That's just who I am
-- How should I put it?
-- put something into words
-- Don't get me wrong
-- I can relate to that
-- strike a chord with someone
+- [[be-comfortable-with-something|be comfortable with something]]
+- [[that-s-just-who-i-am|That's just who I am]]
+- [[how-should-i-put-it|How should I put it?]]
+- [[put-something-into-words|put something into words]]
+- [[don-t-get-me-wrong|Don't get me wrong]]
+- [[i-can-relate-to-that|I can relate to that]]
+- [[strike-a-chord-with-someone|strike a chord with someone]]

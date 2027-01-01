@@ -10,8 +10,18 @@ tags:
   - discussion
   - diplomacy
 lexicon:
-  - fair-enough
-  - that-s-not-quite-what-i-mean
+- you-have-a-point
+- see-where-someone-is-coming-from
+- fair-enough
+- i-wouldn-t-go-that-far
+- don-t-get-me-wrong
+- not-necessarily
+- that-s-not-quite-what-i-mean
+- it-depends-on-how-you-look-at-it
+- let-s-agree-to-disagree
+- i-wouldn-t-put-it-that-way
+- what-makes-you-say-that
+- make-sense
 contexts:
   - text: You have a point, but there's another factor.
     translations:
@@ -68,6 +78,14 @@ contexts:
       - reasoning
       - collocations
     notes: Признание логичности объяснения.
+  - text: Don't get me wrong. I like the place, but it's too far away.
+    translations:
+      ru:
+        - Не пойми меня неправильно. Место мне нравится, но оно слишком далеко.
+    tags:
+      - clarification
+      - communication
+    notes: Предваряет уточнение своей позиции.
 sourceRefs:
   - "known.v3 UX5 acceptance (source commit: f9f8e2c40aa0b535fb7ccf438385c91d26ec4ac4)"
 ---
@@ -132,15 +150,15 @@ Instruction: Прослушайте разговор и определите, в
 
 ## Vocabulary
 
-- You have a point
-- see where someone is coming from
+- [[you-have-a-point|You have a point]]
+- [[see-where-someone-is-coming-from|see where someone is coming from]]
 - [[fair-enough|Fair enough]]
-- I wouldn't go that far
-- Don't get me wrong
-- Not necessarily
+- [[i-wouldn-t-go-that-far|I wouldn't go that far]]
+- [[don-t-get-me-wrong|Don't get me wrong]]
+- [[not-necessarily|Not necessarily]]
 - [[that-s-not-quite-what-i-mean|That's not quite what I mean]]
-- It depends on how you look at it
-- Let's agree to disagree
-- I wouldn't put it that way
-- What makes you say that?
-- make sense
+- [[it-depends-on-how-you-look-at-it|It depends on how you look at it]]
+- [[let-s-agree-to-disagree|Let's agree to disagree]]
+- [[i-wouldn-t-put-it-that-way|I wouldn't put it that way]]
+- [[what-makes-you-say-that|What makes you say that?]]
+- [[make-sense|make sense]]

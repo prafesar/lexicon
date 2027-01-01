@@ -6,6 +6,10 @@ slug: productive-patterns
 title: Продуктивные конструкции
 description: Модели, которые можно наполнить разными словами.
 tags: []
+lexicon:
+- suggest-doing
+- the-more-the-more
+- suggest
 contexts:
   - text: She suggested postponing the release.
     translations:
@@ -27,6 +31,6 @@ Suggest + -ing предлагает действие. Конструкция the
 
 ## Vocabulary
 
-- suggest doing
-- the more…, the more…
-- suggest
+- [[suggest-doing|suggest doing]]
+- [[the-more-the-more|the more…, the more…]]
+- [[suggest|suggest]]

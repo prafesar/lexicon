@@ -8,6 +8,19 @@ description: Начинаем непринуждённый разговор, п�
 tags:
   - communication
   - everyday-life
+lexicon:
+- what-are-you-up-to
+- what-have-you-been-up-to
+- how-s-it-going
+- how-come
+- i-ve-been-meaning-to-ask-you
+- speaking-of-which
+- by-the-way
+- now-that-you-mention-it
+- tell-me-about-it
+- small-world
+- what-brings-you-here
+- it-was-nice-talking-to-you
 contexts:
   - text: What are you up to this weekend?
     translations:
@@ -151,15 +164,15 @@ Instruction: Прослушайте разговор. Обратите вним�
 
 ## Vocabulary
 
-- What are you up to?
-- What have you been up to?
-- How's it going?
-- How come?
-- I've been meaning to ask you
-- Speaking of which
-- By the way
-- Now that you mention it
-- Tell me about it
-- Small world
-- What brings you here?
-- It was nice talking to you
+- [[what-are-you-up-to|What are you up to?]]
+- [[what-have-you-been-up-to|What have you been up to?]]
+- [[how-s-it-going|How's it going?]]
+- [[how-come|How come?]]
+- [[i-ve-been-meaning-to-ask-you|I've been meaning to ask you]]
+- [[speaking-of-which|Speaking of which]]
+- [[by-the-way|By the way]]
+- [[now-that-you-mention-it|Now that you mention it]]
+- [[tell-me-about-it|Tell me about it]]
+- [[small-world|Small world]]
+- [[what-brings-you-here|What brings you here?]]
+- [[it-was-nice-talking-to-you|It was nice talking to you]]

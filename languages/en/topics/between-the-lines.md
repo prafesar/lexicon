@@ -10,8 +10,18 @@ tags:
   - communication
   - perspective
 lexicon:
-  - connect-the-dots
-  - make-sense-of-something
+- read-between-the-lines
+- take-something-at-face-value
+- a-hint-of-something
+- leave-something-unsaid
+- imply
+- come-across-as-something
+- connect-the-dots
+- make-sense-of-something
+- what-s-the-catch
+- open-to-interpretation
+- strike-a-chord-with-someone
+- put-something-into-words
 contexts:
   - text: If you read between the lines, the letter is almost a warning.
     translations:
@@ -45,6 +55,30 @@ contexts:
       - doubt
       - idioms
     notes: Подозрение о неочевидном условии.
+  - text: Once I saw the second photograph, I could connect the dots.
+    translations:
+      ru:
+        - Когда я увидел вторую фотографию, всё стало складываться.
+    tags:
+      - reasoning
+      - idioms
+    notes: Образ соединения точек; часто о выводе из нескольких фактов.
+  - text: I'm trying to make sense of these figures.
+    translations:
+      ru:
+        - Я пытаюсь разобраться в этих цифрах.
+    tags:
+      - reasoning
+      - collocations
+    notes: Акцент на процессе осмысления; make sense без of — быть понятным.
+  - text: I couldn't quite put my feelings into words.
+    translations:
+      ru:
+        - Я не мог толком выразить свои чувства словами.
+    tags:
+      - communication
+      - collocations
+    notes: Перевести переживание или мысль в словесную форму.
 sourceRefs:
   - "known.v3 UX5 acceptance (source commit: f9f8e2c40aa0b535fb7ccf438385c91d26ec4ac4)"
 ---
@@ -102,15 +136,15 @@ sourceRefs:
 
 ## Vocabulary
 
-- read between the lines
-- take something at face value
-- a hint of something
-- leave something unsaid
-- imply
-- come across as something
+- [[read-between-the-lines|read between the lines]]
+- [[take-something-at-face-value|take something at face value]]
+- [[a-hint-of-something|a hint of something]]
+- [[leave-something-unsaid|leave something unsaid]]
+- [[imply|imply]]
+- [[come-across-as-something|come across as something]]
 - [[connect-the-dots|connect the dots]]
 - [[make-sense-of-something|make sense of something]]
-- What's the catch?
-- open to interpretation
-- strike a chord with someone
-- put something into words
+- [[what-s-the-catch|What's the catch?]]
+- [[open-to-interpretation|open to interpretation]]
+- [[strike-a-chord-with-someone|strike a chord with someone]]
+- [[put-something-into-words|put something into words]]

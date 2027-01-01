@@ -1,0 +1,13 @@
+slug: suggest
+text: suggest
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru:
+        - предлагать
+        - советовать
+forms:
+  - suggests
+  - suggested
+  - suggesting

@@ -10,7 +10,21 @@ tags:
   - everyday-life
   - informal
 lexicon:
-  - fair-enough
+- what-s-going-on
+- what-are-you-up-to
+- what-do-you-mean
+- are-you-serious
+- you-ve-got-to-be-kidding-me
+- what-s-the-catch
+- make-sense
+- see-something-coming
+- now-that-you-mention-it
+- it-s-not-what-it-looks-like
+- i-wouldn-t-go-that-far
+- don-t-get-me-wrong
+- tell-me-about-it
+- let-s-get-this-straight
+- fair-enough
 contexts:
   - text: Why is everyone outside? What's going on?
     translations:
@@ -51,6 +65,87 @@ contexts:
       - clarification
       - communication
     notes: Уточнение фактов; может звучать настойчиво.
+  - text: What are you up to this weekend?
+    translations:
+      ru:
+        - Что планируешь на выходные?
+    tags:
+      - communication
+      - clarification
+    notes: В зависимости от контекста — интерес к планам или подозрение.
+  - text: The train's cancelled again? You've got to be kidding me.
+    translations:
+      ru:
+        - Поезд опять отменили? Да ты шутишь!
+    tags:
+      - surprise
+      - frustration
+    notes: Сильное недоверие или досада.
+  - text: Free delivery for a year? What's the catch?
+    translations:
+      ru:
+        - Бесплатная доставка на год? В чём подвох?
+    tags:
+      - doubt
+      - idioms
+    notes: Подозрение о неочевидном условии.
+  - text: Oh, so the key opens both doors. That makes sense.
+    translations:
+      ru:
+        - А, ключ открывает обе двери. Теперь понятно.
+    tags:
+      - reasoning
+      - collocations
+    notes: Признание логичности объяснения.
+  - text: She sold the house and moved to Iceland? I didn't see that coming.
+    translations:
+      ru:
+        - Она продала дом и уехала в Исландию? Вот этого я не ожидал.
+    tags:
+      - surprise
+      - idioms
+    notes: Об неожиданном событии или повороте.
+  - text: Now that you mention it, I haven't seen him all week.
+    translations:
+      ru:
+        - Раз уж ты об этом заговорил, я его всю неделю не видел.
+    tags:
+      - communication
+      - linking
+    notes: Реплика вызывает воспоминание или новую мысль.
+  - text: It's a good film, but the best of the decade? I wouldn't go that far.
+    translations:
+      ru:
+        - Фильм хороший, но лучший за десятилетие? Я бы не стал так утверждать.
+    tags:
+      - disagreement
+      - communication
+    notes: Сдержанное возражение против чрезмерной оценки.
+  - text: Don't get me wrong. I like the place, but it's too far away.
+    translations:
+      ru:
+        - Не пойми меня неправильно. Место мне нравится, но оно слишком далеко.
+    tags:
+      - clarification
+      - communication
+    notes: Предваряет уточнение своей позиции.
+  - text: These meetings are exhausting. — Tell me about it.
+    translations:
+      ru:
+        - Эти совещания выматывают. — И не говори.
+    tags:
+      - agreement
+      - communication
+    notes: Как самостоятельная реакция часто выражает сочувственное согласие;
+      буквальное значение тоже возможно.
+  - text: I'd rather wait until tomorrow. — Fair enough.
+    translations:
+      ru:
+        - Я бы предпочёл подождать до завтра. — Ладно, принимается.
+    tags:
+      - agreement
+      - communication
+    notes: Признание разумности чужого решения или довода.
 sourceRefs:
   - "known.v3 UX5 acceptance (source commit: f9f8e2c40aa0b535fb7ccf438385c91d26ec4ac4)"
 ---
@@ -131,18 +226,18 @@ Instruction: Прослушайте разговор и обратите вни�
 
 ## Vocabulary
 
-- What's going on?
-- What are you up to?
-- What do you mean?
-- Are you serious?
-- You've got to be kidding me
-- What's the catch?
-- make sense
-- see something coming
-- Now that you mention it
-- It's not what it looks like
-- I wouldn't go that far
-- Don't get me wrong
-- Tell me about it
-- Let's get this straight
+- [[what-s-going-on|What's going on?]]
+- [[what-are-you-up-to|What are you up to?]]
+- [[what-do-you-mean|What do you mean?]]
+- [[are-you-serious|Are you serious?]]
+- [[you-ve-got-to-be-kidding-me|You've got to be kidding me]]
+- [[what-s-the-catch|What's the catch?]]
+- [[make-sense|make sense]]
+- [[see-something-coming|see something coming]]
+- [[now-that-you-mention-it|Now that you mention it]]
+- [[it-s-not-what-it-looks-like|It's not what it looks like]]
+- [[i-wouldn-t-go-that-far|I wouldn't go that far]]
+- [[don-t-get-me-wrong|Don't get me wrong]]
+- [[tell-me-about-it|Tell me about it]]
+- [[let-s-get-this-straight|Let's get this straight]]
 - [[fair-enough|Fair enough]]

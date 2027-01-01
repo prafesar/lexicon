@@ -6,6 +6,15 @@ slug: suggestions
 title: Suggest, recommend, propose и offer
 description: Идея, совет, план или помощь.
 tags: []
+lexicon:
+- suggest
+- suggest-doing
+- recommend
+- recommend-doing
+- propose
+- propose-doing
+- offer
+- offer-to-do
 contexts:
   - text: I recommend checking the details.
     translations:
@@ -19,6 +28,10 @@ contexts:
     translations:
       ru:
         - Она предложила помочь.
+  - text: She suggested postponing the release.
+    translations:
+      ru:
+        - Она предложила отложить релиз.
 sourceRefs:
   - known.v3 / lingua-lab editorial examples (as recorded in the source material)
 ---
@@ -31,11 +44,11 @@ Suggest вводит идею, recommend выражает рекомендаци
 
 ## Vocabulary
 
-- suggest
-- suggest doing
-- recommend
-- recommend doing
-- propose
-- propose doing
-- offer
-- offer to do
+- [[suggest|suggest]]
+- [[suggest-doing|suggest doing]]
+- [[recommend|recommend]]
+- [[recommend-doing|recommend doing]]
+- [[propose|propose]]
+- [[propose-doing|propose doing]]
+- [[offer|offer]]
+- [[offer-to-do|offer to do]]

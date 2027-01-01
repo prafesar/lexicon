@@ -1,0 +1,12 @@
+slug: offer
+text: offer
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru:
+        - предлагать
+forms:
+  - offers
+  - offered
+  - offering

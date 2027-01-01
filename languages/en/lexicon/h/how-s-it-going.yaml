@@ -1,0 +1,8 @@
+slug: how-s-it-going
+text: How's it going?
+meanings:
+  - key: general
+    partOfSpeech: null
+    translations:
+      ru:
+        - Как дела? Как всё идёт?

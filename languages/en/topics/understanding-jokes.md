@@ -9,6 +9,19 @@ tags:
   - communication
   - emotions
   - informal
+lexicon:
+- you-ve-got-to-be-kidding-me
+- i-m-just-kidding
+- pull-someone-s-leg
+- get-it
+- you-don-t-say
+- very-funny
+- no-pun-intended
+- understatement
+- to-put-it-mildly
+- have-a-laugh
+- that-s-a-good-one
+- see-something-coming
 contexts:
   - text: Don't worry, I'm just kidding.
     translations:
@@ -119,15 +132,15 @@ sourceRefs:
 
 ## Vocabulary
 
-- You've got to be kidding me
-- I'm just kidding
-- pull someone's leg
-- get it
-- You don't say
-- Very funny
-- No pun intended
-- understatement
-- to put it mildly
-- have a laugh
-- That's a good one
-- see something coming
+- [[you-ve-got-to-be-kidding-me|You've got to be kidding me]]
+- [[i-m-just-kidding|I'm just kidding]]
+- [[pull-someone-s-leg|pull someone's leg]]
+- [[get-it|get it]]
+- [[you-don-t-say|You don't say]]
+- [[very-funny|Very funny]]
+- [[no-pun-intended|No pun intended]]
+- [[understatement|understatement]]
+- [[to-put-it-mildly|to put it mildly]]
+- [[have-a-laugh|have a laugh]]
+- [[that-s-a-good-one|That's a good one]]
+- [[see-something-coming|see something coming]]

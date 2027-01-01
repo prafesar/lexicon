@@ -1,0 +1,13 @@
+slug: propose
+text: propose
+meanings:
+  - key: general
+    partOfSpeech: verb
+    translations:
+      ru:
+        - предлагать
+        - сделать предложение
+forms:
+  - proposes
+  - proposed
+  - proposing

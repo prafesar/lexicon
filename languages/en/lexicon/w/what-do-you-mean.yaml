@@ -1,0 +1,8 @@
+slug: what-do-you-mean
+text: What do you mean?
+meanings:
+  - key: general
+    partOfSpeech: null
+    translations:
+      ru:
+        - Что ты имеешь в виду?
