@@ -6,6 +6,7 @@ meanings:
     translations:
       ru:
         - предлагать
+        - предлагать сделать самому
 forms:
   - offers
   - offered

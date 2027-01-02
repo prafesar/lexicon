@@ -11,9 +11,9 @@ tags:
   - boundaries
 lexicon:
 - be-into-something
-- have-a-soft-spot-for-someone-or-something
+- soft-spot
 - it-s-not-my-cup-of-tea
-- tend-to-do-something
+- tend
 - would-rather
 - be-comfortable-with-something
 - that-s-just-who-i-am
@@ -155,9 +155,9 @@ sourceRefs:
 ## Vocabulary
 
 - [[be-into-something|be into something]]
-- [[have-a-soft-spot-for-someone-or-something|have a soft spot for someone or something]]
+- [[soft-spot|soft spot]]
 - [[it-s-not-my-cup-of-tea|It's not my cup of tea]]
-- [[tend-to-do-something|tend to do something]]
+- [[tend|tend]]
 - [[would-rather|would rather]]
 - [[be-comfortable-with-something|be comfortable with something]]
 - [[that-s-just-who-i-am|That's just who I am]]

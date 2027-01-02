@@ -8,13 +8,9 @@ description: Идея, совет, план или помощь.
 tags: []
 lexicon:
 - suggest
-- suggest-doing
 - recommend
-- recommend-doing
 - propose
-- propose-doing
 - offer
-- offer-to-do
 contexts:
   - text: I recommend checking the details.
     translations:
@@ -44,11 +40,7 @@ Suggest вводит идею, recommend выражает рекомендаци
 
 ## Vocabulary
 
-- [[suggest|suggest]]
-- [[suggest-doing|suggest doing]]
-- [[recommend|recommend]]
-- [[recommend-doing|recommend doing]]
-- [[propose|propose]]
-- [[propose-doing|propose doing]]
-- [[offer|offer]]
-- [[offer-to-do|offer to do]]
+- [[suggest]]
+- [[recommend]]
+- [[propose]]
+- [[offer]]

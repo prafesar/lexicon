@@ -1,8 +1,12 @@
-slug: tend-to-do-something
-text: tend to do something
+slug: tend
+text: tend
 meanings:
   - key: general
-    partOfSpeech: null
+    partOfSpeech: verb
     translations:
       ru:
         - обычно делать что-либо, иметь склонность
+forms:
+  - tends
+  - tended
+  - tending

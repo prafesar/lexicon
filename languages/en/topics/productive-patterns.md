@@ -7,7 +7,6 @@ title: Продуктивные конструкции
 description: Модели, которые можно наполнить разными словами.
 tags: []
 lexicon:
-- suggest-doing
 - the-more-the-more
 - suggest
 contexts:
@@ -31,6 +30,6 @@ Suggest + -ing предлагает действие. Конструкция the
 
 ## Vocabulary
 
-- [[suggest-doing|suggest doing]]
+- [[suggest]]
 - [[the-more-the-more|the more…, the more…]]
 - [[suggest|suggest]]
