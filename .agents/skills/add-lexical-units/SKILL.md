@@ -15,6 +15,27 @@ Follow `AGENTS.md` and `docs/FORMAT.md`. Preserve the existing corpus structure 
 4. Create or update the lexical YAML file in the corresponding alphabetical directory.
 5. Review linguistic accuracy, references and consistency before proposing changes.
 
+## Lexical unit boundaries
+
+- Choose the smallest natural, independently reusable lexical unit that preserves the intended meaning. Length alone is not a criterion.
+- Distinguish lexical units from usage patterns, productive grammatical constructions and complete example utterances.
+- Omit predictable surrounding verbs, articles, complements and placeholder arguments when they are not essential to the lexical identity or meaning.
+- Preserve idioms, phrasal verbs, fixed expressions and conventional formulas as complete units when shortening would lose their meaning, naturalness or learning value. Retain argument placeholders when needed to represent an essential construction.
+- Keep typical usage patterns and full examples in editorial materials and contexts rather than creating separate lexical entries for every realization of the same unit.
+- Search for an existing entry with the intended meaning before adding a longer expression or replacing an existing entry. Do not merge entries solely because their texts overlap.
+
+Examples:
+
+| Candidate | Preferred treatment |
+| --- | --- |
+| `have a soft spot for someone or something` | Use `soft spot` for the figurative noun meaning; illustrate `have a soft spot for` in contexts. |
+| `I've always had a soft spot for dogs.` | Keep as a context, linked to the relevant lexical unit. |
+| `out of the blue` | Preserve the complete idiom. |
+| `beat around the bush` | Preserve the complete idiom; the verb and article are essential to its conventional form. |
+| `take something into account` | Preserve the idiomatic construction `take into account`, retaining the argument pattern in usage examples. |
+
+When correcting existing entries, preserve valid meanings and original contexts, update affected editorial references, and verify that no dangling references remain. Leave ambiguous cases unchanged and report them. Do not perform unrelated bulk rewrites.
+
 ## Meanings
 
 - Prioritize common contemporary usage and practical learning value.
@@ -64,6 +85,7 @@ Enrich existing entries progressively as they are edited; do not perform a bulk 
 Verify that:
 
 - No unnecessary duplicate entry is introduced; shared forms alone do not establish duplication.
+- The entry is a minimal natural lexical unit, not an unnecessarily expanded usage pattern or example; essential fixed expressions remain intact.
 - The canonical form, slug and file location are consistent.
 - Meanings, translations and grammatical forms are accurate.
 - Single-word entries explicitly contain `forms`.
